@@ -1,0 +1,69 @@
+name: Bug report
+description: Something does not work as the docs say.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. One problem per report, please.
+  - type: dropdown
+    id: project
+    attributes:
+      label: Mod or plugin
+      options:
+        - Brita Essentials
+        - Other (name it below)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Mod version
+      description: The version in the jar's name or in the game's mod list.
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: minecraft
+    attributes:
+      label: Minecraft version
+      options:
+        - "26.3"
+        - "1.21.1"
+        - Other (name it below)
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - Dedicated server
+        - Singleplayer
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead.
+      placeholder: |
+        1. Run /pwarp set shop
+        2. ...
+        Expected: ...
+        Happened: ...
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods
+      description: LuckPerms, TAB, claim mods or a modpack name, if any.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Paste the server log (logs/latest.log) or a link to it (for example mclo.gs). Remove IP addresses and other private data first.
+      render: text
