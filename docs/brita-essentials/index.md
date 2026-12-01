@@ -44,4 +44,4 @@ These pages describe Brita Essentials 0.2.0.
 | [Teleport requests](./modules/tpa.md) | `/tpa`, `/tpahere` with clickable accept and deny |
 | [Player warps](./modules/player-warps.md) | Warps players create themselves, with categories, ratings and visit prices |
 
-Found a bug or missing something? [Report it here](https://github.com/realBritakee/britakee-docs/issues/new/choose).
+Found a bug or missing something? [Report it here](https://github.com/realBritakee/brita-docs/issues/new/choose).

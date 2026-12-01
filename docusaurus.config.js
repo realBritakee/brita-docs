@@ -3,11 +3,11 @@
 
 import {themes as prismThemes} from 'prism-react-renderer';
 
-const repo = 'https://github.com/realBritakee/britakee-docs';
+const repo = 'https://github.com/realBritakee/brita-docs';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Britakee Docs',
+  title: 'Brita Docs',
   tagline: 'Guides for the Minecraft mods and plugins of Britakee Studios',
   favicon: 'img/logo.svg',
 
@@ -15,11 +15,11 @@ const config = {
     v4: true,
   },
 
-  // GitHub Pages project site: https://realbritakee.github.io/britakee-docs/
+  // GitHub Pages project site: https://realbritakee.github.io/brita-docs/
   url: 'https://realbritakee.github.io',
-  baseUrl: '/britakee-docs/',
+  baseUrl: '/brita-docs/',
   organizationName: 'realBritakee',
-  projectName: 'britakee-docs',
+  projectName: 'brita-docs',
   trailingSlash: false,
 
   onBrokenLinks: 'throw',
@@ -74,9 +74,9 @@ const config = {
         respectPrefersColorScheme: false,
       },
       navbar: {
-        title: 'Britakee Docs',
+        title: 'Brita Docs',
         logo: {
-          alt: 'Britakee Docs',
+          alt: 'Brita Docs',
           src: 'img/logo.svg',
         },
         items: [

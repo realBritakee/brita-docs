@@ -5,7 +5,7 @@ not here.
 
 ## Report a bug or suggest a feature
 
-Use [New issue](https://github.com/realBritakee/britakee-docs/issues/new/choose) and pick a form. Search the
+Use [New issue](https://github.com/realBritakee/brita-docs/issues/new/choose) and pick a form. Search the
 open issues first; one problem per issue.
 
 ## Fix a page

@@ -1,13 +1,13 @@
-# Britakee Docs
+# Brita Docs
 
 Documentation for the Minecraft mods and plugins of Britakee Studios:
-**https://realbritakee.github.io/britakee-docs/**
+**https://realbritakee.github.io/brita-docs/**
 
 | Project | Docs |
 |---|---|
-| Brita Essentials (NeoForge, Minecraft 26.3 and 1.21.1) | [Read](https://realbritakee.github.io/britakee-docs/brita-essentials) |
+| Brita Essentials (NeoForge, Minecraft 26.3 and 1.21.1) | [Read](https://realbritakee.github.io/brita-docs/brita-essentials) |
 
-- Found a bug or have an idea? [Open an issue](https://github.com/realBritakee/britakee-docs/issues/new/choose).
+- Found a bug or have an idea? [Open an issue](https://github.com/realBritakee/brita-docs/issues/new/choose).
 - Want to fix a page? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## How the site works
@@ -21,7 +21,7 @@ Actions"). Pull requests are only test-built.
 
 ```
 npm ci        # install
-npm start     # local preview at http://localhost:3000/britakee-docs/
+npm start     # local preview at http://localhost:3000/brita-docs/
 npm run build # full build into build/, fails on broken links
 ```
 
