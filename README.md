@@ -6,6 +6,7 @@ Documentation for the Minecraft mods and plugins of Britakee Studios:
 | Project | Docs |
 |---|---|
 | Brita Essentials (NeoForge, Minecraft 26.3 and 1.21.1) | [Read](https://realbritakee.github.io/brita-docs/brita-essentials) |
+| Fallout Gunpack (TaCZ gun pack, Forge, NeoForge and Fabric, Minecraft 1.18.2 to 26.3) | [Read](https://realbritakee.github.io/brita-docs/fallout-gunpack) |
 
 - Found a bug or have an idea? [Open an issue](https://github.com/realBritakee/brita-docs/issues/new/choose).
 - Want to fix a page? See [CONTRIBUTING.md](CONTRIBUTING.md).

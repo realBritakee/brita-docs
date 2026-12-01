@@ -10,6 +10,12 @@ const projects = [
     text: 'Nicknames, chat, menus from files, an economy, a shop, warps, homes, teleport requests and player warps for NeoForge servers.',
     tags: ['NeoForge', 'Minecraft 26.3', 'Minecraft 1.21.1', 'Server side'],
   },
+  {
+    name: 'Fallout Gunpack',
+    to: '/fallout-gunpack',
+    text: 'Fallout weapons, ammo and a scope for TaCZ, with attachments and damage settings, for every TaCZ version.',
+    tags: ['Forge', 'NeoForge', 'Fabric', 'Minecraft 1.18.2 to 26.3'],
+  },
 ];
 
 function ProjectCard({project}) {
@@ -43,11 +49,11 @@ export default function Home() {
             Commands, permissions, settings and examples, for server owners and players.
           </p>
           <div className="brita-hero__buttons">
-            <Link className="button button--primary button--lg" to="/brita-essentials/getting-started">
-              Get started
-            </Link>
-            <Link className="button button--secondary button--lg" to="/brita-essentials">
+            <Link className="button button--primary button--lg" to="/brita-essentials">
               Brita Essentials
+            </Link>
+            <Link className="button button--secondary button--lg" to="/fallout-gunpack">
+              Fallout Gunpack
             </Link>
           </div>
         </div>

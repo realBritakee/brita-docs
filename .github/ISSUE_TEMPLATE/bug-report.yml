@@ -13,6 +13,7 @@ body:
       label: Mod or plugin
       options:
         - Brita Essentials
+        - Fallout Gunpack
         - Other (name it below)
     validations:
       required: true

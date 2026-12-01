@@ -87,6 +87,12 @@ const config = {
             label: 'Brita Essentials',
           },
           {
+            type: 'docSidebar',
+            sidebarId: 'falloutGunpack',
+            position: 'left',
+            label: 'Fallout Gunpack',
+          },
+          {
             href: `${repo}/issues/new/choose`,
             label: 'Report a bug',
             position: 'right',
@@ -106,6 +112,8 @@ const config = {
             items: [
               {label: 'Brita Essentials', to: '/brita-essentials'},
               {label: 'Getting started', to: '/brita-essentials/getting-started'},
+              {label: 'Fallout Gunpack', to: '/fallout-gunpack'},
+              {label: 'Fallout Gunpack settings', to: '/fallout-gunpack/settings'},
             ],
           },
           {
