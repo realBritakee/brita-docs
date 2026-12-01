@@ -97,6 +97,11 @@
   box-shadow: none;
 }
 .navbar__title { font-family: var(--f-brand); font-weight: 700; }
+/* A blurred header becomes the frame of the fixed mobile menu and squeezes it to the header's height:
+   no blur while the menu is open, and a solid menu background. */
+.navbar.navbar-sidebar--show { backdrop-filter: none; }
+.navbar-sidebar { background-color: var(--bg); }
+.navbar-sidebar__brand { border-bottom: 1px solid var(--border); }
 
 .footer {
   border-top: 1px solid var(--border);
