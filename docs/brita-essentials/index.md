@@ -12,6 +12,8 @@ a colour menu, mentions, a server spawn and `/back`, warps, homes, teleport requ
 ratings, an economy with several currencies, a shop with menus and signs, menus from files and your own
 commands.
 
+These pages describe Brita Essentials 0.2.0.
+
 - **Server side only.** Players join with a normal game, no mod needed on their side.
 - **Minecraft 26.3 and 1.21.1** on NeoForge.
 - **Every part can be switched off.** Each [module](./getting-started.md#modules) can be turned off completely.
